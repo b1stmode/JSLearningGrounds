@@ -1,6 +1,9 @@
 /*
 Project: Temperature Converter
 
+Purpose:
+Convert a temperature between Celsius and Fahrenheit using basic arithmetic and print the results.
+
 Concepts practiced:
 - Variables
 - Arithmetic operators
@@ -8,7 +11,10 @@ Concepts practiced:
 - Console output
 
 Date:
-2026-07-28
+2026-28-07
+
+Time spent:
+not recorded
 */
 
 let celsius = 30

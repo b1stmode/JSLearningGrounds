@@ -1,18 +1,22 @@
 /*
 Project: Discount Calculator
 
+Purpose:
+Use a function with a return value to calculate a price after a discount.
+
 Concepts practiced:
 - Variables
 - Arithmetic operators
+- Functions
+- Return statement
+- Template literals
 - Console output
-- functions
-- return statement
-
 
 Date:
-2026-08-03
+2026-03-08
 
-time spent on the drill: 1 minute
+Time spent:
+1 minute
 */
 
 let calculateDiscount = function(price, discountPercentage){

@@ -1,17 +1,20 @@
 /*
-Project: Bill Splitter 
+Project: Bill Splitter
+
+Purpose:
+Split a bill with tip among a group of people and print a cost breakdown.
 
 Concepts practiced:
 - Variables
 - Arithmetic operators
-- Console output
 - Template literals
-Learned:
+- Console output
 
 Date:
-2026-07-29
+2026-29-07
 
-time spent on the drill: 8-9 minutes
+Time spent:
+8-9 minutes
 */
 
 let billPrice = 100

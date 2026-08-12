@@ -1,17 +1,20 @@
 /*
-Project: Rectangle PrinterV2
+Project: Rectangle Printer V2
+
+Purpose:
+Print a rectangle of symbols using nested for loops instead of the string repeat() method.
 
 Concepts practiced:
 - Variables
 - Arithmetic operators
+- Nested for loops
 - Console output
-- ** Nested for loops **
-
 
 Date:
 2026-08-01
 
-time spent on the drill: 3.5 minutes
+Time spent:
+3.5 minutes
 */
 
 let Rows = 4

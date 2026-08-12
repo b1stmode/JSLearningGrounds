@@ -1,17 +1,22 @@
 /*
 Project: Inventory Search
 
+Purpose:
+Search an array for items using includes and indexOf, branching on the result with if / else.
+
 Concepts practiced:
 - Variables
+- Arrays
+- Array methods (includes, indexOf)
+- If / else statements
+- Template literals
 - Console output
-- arrays
-- array methods
-
 
 Date:
 2026-08-04
 
-time spent on the drill: 3 minutes
+Time spent:
+3 minutes
 */
 
 let Inventory = ["Water", "IFAK", "Map", "Radio", "Knife"]

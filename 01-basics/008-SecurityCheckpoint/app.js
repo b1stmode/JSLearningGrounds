@@ -1,18 +1,22 @@
 /*
 Project: Security Checkpoint
 
+Purpose:
+Loop through a range of IDs and skip every fourth one using continue.
+
 Concepts practiced:
 - Variables
 - Arithmetic operators
+- Template literals
+- For loops
+- Continue statement
 - Console output
-- for loops
-- break/continue statements
-
 
 Date:
-2026-07-31
+2026-31-07
 
-time spent on the drill:  minutes
+Time spent:
+not recorded
 */
 // variables 
 

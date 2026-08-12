@@ -1,18 +1,22 @@
 /*
 Project: Radio Log
 
+Purpose:
+Find the first and last occurrence of a repeated value in an array using indexOf and lastIndexOf.
+
 Concepts practiced:
 - Variables
+- Arrays
+- Array methods (indexOf, lastIndexOf, includes)
+- If / else statements
+- Template literals
 - Console output
-- arrays
-- array methods
-- if/ else if statements
-
 
 Date:
 2026-08-04
 
-time spent on the drill: 3 minutes
+Time spent:
+3 minutes
 */
 
 let radioLog = ["Alpha", "Bravo", "Alpha", "Charlie", "Bravo", "Alpha"]

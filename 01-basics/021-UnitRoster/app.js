@@ -1,18 +1,22 @@
 /*
 Project: Unit Roster
 
+Purpose:
+Loop over an array with for...of and split it into groups using slice.
+
 Concepts practiced:
 - Variables
+- Arrays
+- Array slicing (slice)
+- For...of loop
+- Template literals
 - Console output
-- arrays
-- array slicing
-- for..of loop
-
 
 Date:
 2026-08-09
 
-time spent on the drill: 3-4 minutes
+Time spent:
+3-4 minutes
 */
 const unitMemnbers = ["John", "Mike", "Radar", "Darius", "Sasha"];
 

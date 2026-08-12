@@ -1,15 +1,21 @@
 /*
 Project: Temperature Converter V2
 
+Purpose:
+Extend the temperature converter with if / else if checks that flag boiling or freezing points.
+
 Concepts practiced:
 - Variables
 - Arithmetic operators
 - Template literals
-if/ else if statements
+- If / else if statements
 - Console output
 
 Date:
-2026-07-28
+2026-28-07
+
+Time spent:
+not recorded
 */
 
 let celsius = 100

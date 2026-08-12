@@ -1,16 +1,22 @@
 /*
 Project: Count Down
 
+Purpose:
+Print a countdown from 10 to 0 using both a for loop and a while loop.
+
 Concepts practiced:
 - Variables
 - Arithmetic operators
+- Template literals
+- For loops
+- While loops
 - Console output
-- for/while loops
 
 Date:
-2026-07-30
+2026-30-07
 
-time spent on the drill: 4 minutes
+Time spent:
+4 minutes
 */
 
 // for loop version:
