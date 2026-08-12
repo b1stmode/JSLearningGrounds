@@ -1,18 +1,21 @@
 /*
 Project: Bill Splitter V2
 
+Purpose:
+Extend the bill splitter with input validation and a tip-size classification using if / else if.
+
 Concepts practiced:
 - Variables
 - Arithmetic operators
-- Console output
 - Template literals
-- "if / else if" statements
-Learned:
+- If / else if statements
+- Console output
 
 Date:
-2026-07-29
+2026-29-07
 
-time spent on the drill: 9 minutes
+Time spent:
+9 minutes
 */
 
 let billPrice = 100

@@ -1,18 +1,22 @@
 /*
 Project: Mission Brief Extractor
 
+Purpose:
+Extract a middle slice of an array with slice and Math.floor, then loop over it with for...of.
+
 Concepts practiced:
 - Variables
+- Arrays
+- Array slicing (slice)
+- Math.floor()
+- For...of loop
 - Console output
-- arrays
-- array slicing
-- for..of loop
-
 
 Date:
 2026-08-09
 
-time spent on the drill: 4 minutes
+Time spent:
+4 minutes
 */
 
 const missions = [

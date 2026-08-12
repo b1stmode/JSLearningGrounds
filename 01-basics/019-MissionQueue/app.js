@@ -1,17 +1,20 @@
 /*
 Project: Mission Queue
 
+Purpose:
+Reorder an array in place using reverse and sort.
+
 Concepts practiced:
 - Variables
+- Arrays
+- Array methods (reverse, sort)
 - Console output
-- arrays
-- array methods
-
 
 Date:
 2026-08-04
 
-time spent on the drill: 1 minute
+Time spent:
+1 minute
 */
 let missions = ["Recon", "Assault", "Rescue", "Sabotage"]
 console.log(missions)

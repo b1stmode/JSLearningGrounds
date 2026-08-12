@@ -1,5 +1,5 @@
 /*
-Project: Treasure Hunt
+Project: Patrol Log
 
 Concepts practiced:
 - Variables
@@ -10,9 +10,9 @@ Concepts practiced:
 
 
 Date:
-2026-07-31
+2026-31-07
 
-time spent on the drill:  minutes
+time spent on the drill: 2-3 minutes
 */
 
 for (let i = 1; i <= 15; i++){

@@ -1,20 +1,22 @@
 /*
 Project: Score Analyzer
 
+Purpose:
+Chain filter, reduce, and map to filter, total, and reformat a list of scores.
+
 Concepts practiced:
 - Variables
+- Arrays
+- Array methods (filter, reduce, map)
+- Arrow functions
+- Template literals
 - Console output
-- arrays
-- array methods
-- filter() function
-- reduce() function
-- map() function
-
 
 Date:
 2026-08-10
 
-time spent on the drill: 5 minutes
+Time spent:
+5 minutes
 */
 
 const scores = [42, 87, 63, 91, 74, 55]

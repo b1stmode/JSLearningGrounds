@@ -1,18 +1,21 @@
 /*
 Project: Backpack Inventory
 
+Purpose:
+Add and remove items from an array using push and pop, tracking its length along the way.
+
 Concepts practiced:
 - Variables
-- Arithmetic operators
+- Arrays
+- Array methods (push, pop)
+- Template literals
 - Console output
-- arrays
-- array methods
-
 
 Date:
 2026-08-03
 
-time spent on the drill: 2 minutes
+Time spent:
+2 minutes
 */
 
 console.log("Backpack Inventory")

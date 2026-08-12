@@ -1,19 +1,23 @@
 /*
 Project: Equipment Inspection
 
+Purpose:
+Combine slice, includes, indexOf, sort, and a for...of loop to inspect a list of gear.
+
 Concepts practiced:
 - Variables
+- Arrays
+- Array slicing (slice)
+- Array methods (includes, indexOf, sort)
+- For...of loop
+- Template literals
 - Console output
-- arrays
-- array methods
-- array slicing
-- for..of loop
-
 
 Date:
 2026-08-09
 
-time spent on the drill: 3 minutes
+Time spent:
+3 minutes
 */
 
 const equipment = [

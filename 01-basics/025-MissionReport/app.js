@@ -1,19 +1,22 @@
 /*
 Project: Mission Report
 
+Purpose:
+Join an array into a string with join, then split it back into an array with split.
+
 Concepts practiced:
 - Variables
+- Arrays
+- Array methods (join)
+- String methods (split)
+- Template literals
 - Console output
-- arrays
-- array methods
-- join() function
-- split() function
-
 
 Date:
 2026-08-10
 
-time spent on the drill: 2 minutes
+Time spent:
+2 minutes
 */
 
 const missions = ["Recon", "Assault", "Extraction", "Escort"]

@@ -10,9 +10,9 @@ Concepts practiced:
 
 
 Date:
-2026-07-31
+2026-31-07
 
-time spent on the drill: 2 minutes
+time spent on the drill: 1.5 minutes
 */
 
 for(i = 1; i <= 20; i++){

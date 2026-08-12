@@ -1,17 +1,21 @@
 /*
 Project: Rectangle Printer
 
+Purpose:
+Print a rectangle of repeated symbols using a for loop and the string repeat() method.
+
 Concepts practiced:
 - Variables
 - Arithmetic operators
+- For loops
+- String repeat() method
 - Console output
-- for loops
-
 
 Date:
 2026-08-01
 
-time spent on the drill: 3.5 minutes
+Time spent:
+3.5 minutes
 */
 
 let Rows = 3

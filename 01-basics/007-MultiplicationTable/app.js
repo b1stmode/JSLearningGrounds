@@ -1,16 +1,22 @@
 /*
 Project: Multiplication Table
 
+Purpose:
+Print a multiplication table for a number using both a for loop and a while loop.
+
 Concepts practiced:
 - Variables
 - Arithmetic operators
+- Template literals
+- For loops
+- While loops
 - Console output
-- for/while loops
 
 Date:
-2026-07-30
+2026-30-07
 
-time spent on the drill: 5 minutes
+Time spent:
+5 minutes
 */
 // variables
 let number = 7

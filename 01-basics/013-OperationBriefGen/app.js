@@ -1,17 +1,21 @@
 /*
 Project: Operation Brief Generator
 
+Purpose:
+Use a function with parameters to print formatted mission briefs for multiple missions.
+
 Concepts practiced:
 - Variables
-- Arithmetic operators
+- Functions
+- Function parameters
+- Template literals
 - Console output
-- functions
-
 
 Date:
 2026-08-02
 
-time spent on the drill: 2.8 - 3 minutes
+Time spent:
+2.8 - 3 minutes
 */
 
 let name = "Operation Thunderstrike"

@@ -1,20 +1,21 @@
 /*
 Project: Supply Manifest
 
+Purpose:
+Combine concat, filter, and map to build a new array from two source arrays.
+
 Concepts practiced:
 - Variables
+- Arrays
+- Array methods (concat, filter, map)
+- Arrow functions
 - Console output
-- arrays
-- array methods
-- map() function
-- filter() function
-- concat() function
-
 
 Date:
 2026-08-10
 
-time spent on the drill: 2 minutes
+Time spent:
+2 minutes
 */
 
 const primary = ["Radio", "IFAK", "Water"]

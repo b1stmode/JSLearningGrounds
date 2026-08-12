@@ -1,19 +1,23 @@
 /*
 Project: Mission Ranking
 
+Purpose:
+Use a function with if / else if branches to rank a mission score into a category.
+
 Concepts practiced:
 - Variables
-- Arithmetic operators
+- Comparison operators
+- Functions
+- Return statement
+- If / else if statements
+- Template literals
 - Console output
-- functions
-- return statement
-- if/ else if statements
-
 
 Date:
 2026-08-03
 
-time spent on the drill: 2.9 minutes
+Time spent:
+2.9 minutes
 */
 
 let getMissionRating = function(score){
