@@ -1,22 +1,18 @@
 /*
 Project: Squad Roster
 
-Purpose:
-Create an array of names, read and update elements by index, and print the first and last members.
-
 Concepts practiced:
 - Variables
 - Arithmetic operators
-- Arrays
-- Array indexing
-- Template literals
 - Console output
 
-Date:
-2026-03-08
+- arrays
 
-Time spent:
-3-4 minutes
+
+Date:
+2026-08-03
+
+time spent on the drill: 3-4 minutes
 */
 let squad = ["John", "Mike", "Radar", "Darius", "Sasha"] 
 let firstMember = squad[0]
